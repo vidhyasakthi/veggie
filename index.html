@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Tailwind CDN Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap&subset=latin"
+        rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="flex justify-center gap-80">
+        <div><img src="./images/header_logo.svg" alt=""></div>
+        <div class="py-10 flex gap-10 font-medium">
+            <a href="./index.html" class="text-[#5FBA46]">HOME</a>
+            <a href="./adoption.html" class="hover:text-[#5FBA46]">ABOUT</a>
+            <a href="./resources.html" class="hover:text-[#5FBA46]">SHOP</a>
+            <a href="./resources.html" class="hover:text-[#5FBA46]">CATEGORIES</a>
+            <a href="./resources.html" class="hover:text-[#5FBA46]">CONTACT US</a>
+        </div>
+
+        <div class="py-10"><a href="./index.html" class=" relative bottom-2"><button
+                    class="bg-[#5FBA46] w-32 h-10 rounded-full text-white font-semibold">SIGN IN</button></a></div>
+
+    </div>
+
+    <!-- Banner -->
+    <div>
+        <img src="./images/bg banner.webp" alt="" class="w-full h-[800px]">
+        <div class="-mt-96 ml-40">
+            <h1 class="font-bold text-5xl  text-[#5FBA46]">FARM FRESH PRODUCE!</h1>
+            <p class="font-bold text-[25px]  text-white">Delicious Grown, Naturally Harvested</p>
+            <a href="./index.html" class=""><button
+                    class="bg-[#5FBA46] w-32 h-12 rounded-full text-white font-semibold mt-10">SIGN IN</button></a>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <div>
+        <div class=" text-center mt-72">
+            <h1 class="text-4xl font-semibold text-[#2A3615]">Explore Our Online Fruit & Veggies Store</h1>
+            <!-- Search Box -->
+  <div class="flex w-[800px] h-12 mt-5 ml-[360px]">
+    <input 
+      type="search" 
+      
+      class="flex-grow border border-green-500 rounded-l-full px-4 py-3 outline-none"
+    />
+    <button class="bg-[#5FBA46] px-5 rounded-r-full flex items-center justify-center">
+      <img src="./images/looking_search_icon.svg" alt="">
+    </button>
+  </div>
+        </div>
+    </div>
+
+    <!-- flexbox -->
+     <div class=" flex justify-center gap-32 mt-16">
+        <div class="">
+            <h1 class="text-3xl font-semibold text-[#2A3615] w-[550px] tracking-wider">Your Local family owned Fresh Fruit and Vegetables supplier!</h1>
+            <p class="mt-8 w-[550px]">Introducing Veggie Hub, the ultimate destination for businesses in Melbourne seeking fresh and affordable fruit and veggies. Veggie Hub is committed to delivering top-quality produce at unbeatable prices, ensuring customer satisfaction with every purchase.</p><br>
+            <p class="w-[550px]">We meticulously hand-select fresh fruits and vegetables daily from local markets and farmers. This dedication to quality means you can always count on Veggie Hub to provide an extensive selection of exotic and seasonal offerings ready for delivery.</p><br>
+            <p class="w-[550px]">For wholesale customers, Veggie Hub offers convenient doorstep delivery throughout Melbourne, making it easier than ever to access premium produce for your business requirements.</p>
+            <p class="w-[550px]">Be part of the Veggie Hub family and sign up today!</p>
+        </div>
+
+        <div>
+            <img src="./images/images.jpg" alt="" class="w-[550px] h-[450px]">
+        </div>
+     </div>
+
+   <!-- green bg -->
+<div class="w-full h-60 bg-[#5FBA46] py-10 flex justify-center gap-36 mt-16">
+  
+  <div class="flex flex-col items-center">
+    <img src="./images/what_1.png" alt="">
+    <h1 class="text-white text-[20px] text-center mt-4 max-w-[150px]">EXPRESS DELIVERY</h1>
+  </div>
+
+  <div class="flex flex-col items-center">
+    <img src="./images/what_2.png" alt="">
+    <h1 class="text-white text-[20px] text-center mt-4 max-w-[150px]">FRESHNESS GUARANTEED</h1>
+  </div>
+
+  <div class="flex flex-col items-center">
+    <img src="./images/what_3.png" alt="">
+    <h1 class="text-white text-[20px] text-center mt-4 max-w-[150px]">LOCAL FARMER SUPPORT</h1>
+  </div>
+
+  <div class="flex flex-col items-center">
+    <img src="./images/what_4.png" alt="">
+    <h1 class="text-white text-[20px] text-center mt-4 max-w-[180px]">SEASONAL FLAVOUR VARIETY</h1>
+  </div>
+
+  <div class="flex flex-col items-center">
+    <img src="./images/what_5.png" alt="">
+    <h1 class="text-white text-[20px] text-center mt-4 max-w-[150px]">BEST PRICES GUARANTEED</h1>
+  </div>
+
+</div>
+
+<!-- Category Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 w-[90%] max-w-6xl mx-auto my-16">
+  
+  <!-- Card 1 -->
+  <div class="relative group">
+    <img src="./images/img1.png" alt="Vegetable" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">VEGETABLE</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative group">
+    <img src="./images/img2.jpg" alt="Fruit" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">FRUIT</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative group">
+    <img src="./images/img3.jpg" alt="Potato & Onion" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">POTATO & ONION</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative group">
+    <img src="./images/img4.jpg" alt="Tomatoes" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">TOMATOES</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative group">
+    <img src="./images/img5.jpg" alt="Apples & Pears" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">APPLES & PEARS</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative group">
+    <img src="./images/img6.jpg" alt="Stone Fruits" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">STONE FRUITS</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 7 -->
+  <div class="relative group">
+    <img src="./images/img7.jpg" alt="Tomatoes" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">TOMATOES</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 8 -->
+  <div class="relative group">
+    <img src="./images/img8.jpg" alt="Apples & Pears" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">APPLES & PEARS</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+  <!-- Card 9 -->
+  <div class="relative group">
+    <img src="./images/img9.jpg" alt="Stone Fruits" class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white">
+      <h1 class="text-xl font-bold mb-3">STONE FRUITS</h1>
+      <button class="px-6 py-2 border border-white rounded-full hover:bg-white hover:text-black transition">SHOP NOW</button>
+    </div>
+  </div>
+
+</div>
+ 
+<!-- category2 -->
+ <div class="bg-white">
+
+  <div class="max-w-7xl mx-auto p-4">
+    <h2 class="text-3xl font-semibold text-center mb-8">Shop Now for Fruit & Veggies</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/1.jpg" alt="Salad Mix" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">SALAD MIX BOX</h3>
+          <p class="text-sm text-gray-500 mb-4">1.5 Kgs</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/2.webp" alt="Parsley" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">PARSLEY BUNCH</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/3.jpg" alt="Basil" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">BASIL BUNCH</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/4.jpg" alt="Avocados" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">AVOCADO HASS TRAY</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/5.jpg" alt="Watermelon" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">WATERMELON KG</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/6.jpg" alt="Oranges" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">ORANGE BOX (JUICING)</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/7.jpg" alt="Banana" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">BANANA KG</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-#5FBA46 transition">ADD TO CART</button>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="border rounded-lg shadow-sm relative bg-white">
+        <div class="absolute top-2 right-2">
+          <button class="text-pink-500 hover:text-pink-600">❤️</button>
+        </div>
+        <img src="./images/8.jpg" alt="Banana Box" class="w-full h-48 object-cover rounded-t-lg">
+        <div class="p-4 text-center">
+          <h3 class="text-lg font-semibold">BANANA BOX</h3>
+          <p class="text-sm text-gray-500 mb-4">&nbsp;</p>
+          <button class="w-full bg-[#5FBA46] text-white py-2 rounded hover:bg-[#5FBA46] transition">ADD TO CART</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+ </div>
+
+ <!-- flexbox2 -->
+  <div class=" flex justify-center gap-32 mt-16">
+        <div class="">
+            <h1 class="text-3xl font-semibold text-[#2A3615] w-[550px] tracking-wider">Experience the convenience of ordering from Veggie Hub! Whether you prefer to pick up your order or have it delivered, our service is tailored to meet your needs.</h1>
+            <p class="mt-8 w-[550px]">Join the Veggie Hub family and enjoy access to fresh produce delivered straight to your business across Melbourne! Sign up now to become part of the Veggie Hub family.</p><br>
+            <p class="w-[240px]">Queen Victoria Market B Shed
+
+B3-B16 / 1 Queen Street
+
+Melbourne Victoria 3000</p><br>
+            <p class="w-[550px]">Experience the freshest ingredients, sourced directly from the farm straight to your business at wholesale prices!</p>
+           
+        </div>
+
+        <div>
+            <img src="./images/show_img.png" alt="" class="w-[550px] h-[450px]">
+        </div>
+     </div>
+
+      <!-- CTA Bar with Follow Us -->
+  <div class="w-full flex flex-col md:flex-row items-center justify-between mt-16">
+    <div class="bg-[#5FBA46] text-white px-6 py-4 w-full md:w-1/3 text-center md:text-left rounded-tl-xl md:rounded-bl-xl">
+      <span class="font-semibold uppercase">Sign Up Your Business</span> →
+    </div>
+    <div class="bg-gray-100 flex flex-col md:flex-row justify-between items-center w-full md:w-2/3 px-6 py-4">
+      <p class="text-gray-700 text-center md:text-left mb-2 md:mb-0">
+        Does your business need fresh quality produce at the best prices?
+      </p>
+      <div class="flex items-center space-x-4">
+        <span class="text-sm font-medium text-gray-700">FOLLOW US ON</span>
+        <a href="#" class="text-gray-800 hover:text-[#5FBA46] text-xl">📘</a>
+        <a href="#" class="text-gray-800 hover:text-[#5FBA46] text-xl">📸</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-green-950 text-white py-10 relative">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+      <!-- Column 1: Logo + Contact -->
+      <div class="space-y-3 flex flex-col items-center md:items-start">
+        <!-- Logo (use actual logo image if available) -->
+        <div class="text-2xl font-bold flex items-center space-x-2">
+          <span class="text-white">🌿</span>
+          <span class="text-white">VeggieHub</span>
+        </div>
+        <div class="text-sm">0436 627 711</div>
+        <div class="text-sm">support@veggiehub.com.au</div>
+      </div>
+
+      <!-- Column 2: Navigation + Address -->
+      <div class="space-y-4">
+        <nav class="flex flex-wrap justify-center md:justify-start space-x-4 text-[#5FBA46] font-medium">
+          <a href="#" class="hover:underline">Home</a>
+          <a href="#" class="hover:underline">About</a>
+          <a href="#" class="hover:underline">Shop</a>
+          <a href="#" class="hover:underline">Categories</a>
+          <a href="#" class="hover:underline">Contact Us</a>
+        </nav>
+        <div class="text-sm text-gray-300">
+          Queen Victoria Market B Shed,<br />
+          B3–B16 / 1 Queen Street, Melbourne Victoria
+        </div>
+      </div>
+
+      <!-- Column 3: Empty or Optional content -->
+      <div></div>
+
+    </div>
+
+    <!-- Floating Call Button -->
+    <div class="fixed bottom-4 right-4 z-50">
+      <a href="tel:0436627711" class="flex items-center bg-[#5FBA46] text-white px-4 py-2 rounded-full shadow-lg hover:bg-[#5FBA46] transition">
+        <!-- Phone Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a2 2 0 011.94 1.44l1.22 4.88a2 2 0 01-.45 1.82l-2.5 2.5a16.016 16.016 0 006.36 6.36l2.5-2.5a2 2 0 011.82-.45l4.88 1.22A2 2 0 0121 17.72V21a2 2 0 01-2 2h-.5C9.4 23 1 14.6 1 4.5V4a2 2 0 012-2z" />
+        </svg>
+        <span class="font-semibold">0436 627 711</span>
+      </a>
+    </div>
+  </footer>
+
+</body>
+
+</html>
